@@ -33,7 +33,7 @@ AWS.<br>🌐 Explore My Portfolio
 📝 I regularly write articles on
 [LinkedIn](https://www.linkedin.com/in/md-khairul-hasssan/)<br>💬 Ask me about
 Full-Stack (React, Node, Express, MongoDB).<br>📫 Feel free to reach out to me
-via [email](mailto:mdkhairulhasan344@gmail.com)
+via [Email](mailto:mdkhairulhasan344@gmail.com)
 
 ## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> Follow me on Socials:</b>
 
