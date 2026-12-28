@@ -201,11 +201,20 @@ MongoDB).<br>📫 Feel free to reach out to me via
     🚀 Build with Purpose
   </sub>
 
-<img
+<!-- <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1628,50:7257E8,100:22D3EE&height=85&section=footer"
     width="100%"
     alt="Premium Footer Wave"
+  /> -->
+
+  <!-- Animated GitHub Profile Footer Banner -->
+<p align="center">
+  <img
+    src="./assets/khairul_animated_wave_footer.gif"
+    alt="Thanks for visiting! Let's build something together"
+    width="100%"
   />
+</p>
 
 </div>
 
