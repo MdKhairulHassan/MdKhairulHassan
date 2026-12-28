@@ -23,12 +23,18 @@
 
 # 💫 About Me:
 
-👋 Hi, I’m Md Khairul Hasan<br>🖥️ I’m currently working on React.js, Next.js,
-and TypeScript for frontend development.<br>🗄️ I'm using Node.js, Express.js,
-and MongoDB for the backend.<br>🛠️ I’m currently learning Nest.js, PostgreSQL,
-Redis, Docker, and AWS.<br>💬 Ask me about Full-Stack (React, Node, Express,
-MongoDB).<br>📫 Feel free to reach out to me via
-[email](mailto:mdkhairulhasan344@gmail.com)
+👋 Hi, I’m [@MdKhairulHassan](https://github.com/MdKhairulHassan)<br>🖥️ I’m
+currently working on React.js, Next.js, and TypeScript for frontend
+development.<br>🗄️ I'm using Node.js, Express.js, and MongoDB for the
+backend.<br>🛠️ I’m currently learning Nest.js, PostgreSQL, Redis, Docker, and
+AWS.<br>🌐 Explore My Portfolio
+[MdKhairulHassan](https://mdkhairulhasan.vercel.app/) and My
+[Resume](https://drive.google.com/drive/u/0/folders/1cOLltSJox7qPgbaPxEvnMMLfeXtCUAIO)<br>
+
+- 📝 I regularly write articles on
+  [LinkedIn](https://www.linkedin.com/in/md-khairul-hasssan/)<br>💬 Ask me about
+  Full-Stack (React, Node, Express, MongoDB).<br>📫 Feel free to reach out to me
+  via [email](mailto:mdkhairulhasan344@gmail.com)
 
 ## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> Follow me on Socials:</b>
 
