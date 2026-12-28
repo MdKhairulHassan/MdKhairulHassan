@@ -29,7 +29,7 @@ development.<br>🗄️ I'm using Node.js, Express.js, and MongoDB for the
 backend.<br>🛠️ I’m currently learning Nest.js, PostgreSQL, Redis, Docker, and
 AWS.<br>🌐 Explore My Portfolio
 [MdKhairulHasan](https://mdkhairulhasan.vercel.app/) and My
-[Resume](https://drive.google.com/drive/u/0/folders/1cOLltSJox7qPgbaPxEvnMMLfeXtCUAIO)<br>
+[Resume](https://drive.google.com/file/d/1h2-L8xyS_IWmohusdNTyvlE0fkJouzqV/view?usp=sharing)<br>
 📝 I regularly write articles on
 [LinkedIn](https://www.linkedin.com/in/md-khairul-hasssan/)<br>💬 Ask me about
 Full-Stack (React, Node, Express, MongoDB).<br>📫 Feel free to reach out to me
