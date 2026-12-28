@@ -28,7 +28,7 @@ currently working on React.js, Next.js, and TypeScript for frontend
 development.<br>🗄️ I'm using Node.js, Express.js, and MongoDB for the
 backend.<br>🛠️ I’m currently learning Nest.js, PostgreSQL, Redis, Docker, and
 AWS.<br>🌐 Explore My Portfolio
-[MdKhairulHassan](https://mdkhairulhasan.vercel.app/) and My
+[MdKhairulHasan](https://mdkhairulhasan.vercel.app/) and My
 [Resume](https://drive.google.com/drive/u/0/folders/1cOLltSJox7qPgbaPxEvnMMLfeXtCUAIO)<br>
 📝 I regularly write articles on
 [LinkedIn](https://www.linkedin.com/in/md-khairul-hasssan/)<br>💬 Ask me about
