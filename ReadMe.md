@@ -208,7 +208,8 @@ MongoDB).<br>📫 Feel free to reach out to me via
   /> -->
 
   <!-- Animated GitHub Profile Footer Banner -->
-<p align="center">
+  <br/>
+<p align="center" hei>
   <img
     src="./assets/khairul_animated_wave_footer.gif"
     alt="Thanks for visiting! Let's build something together"
